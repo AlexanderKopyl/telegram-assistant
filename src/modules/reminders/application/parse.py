@@ -1,7 +1,7 @@
 import re
 from datetime import datetime, time, date, timedelta
 from zoneinfo import ZoneInfo
-from ...shared.config import Config
+from src.shared.config import Config
 
 TIMEZONE = ZoneInfo(Config.TIMEZONE)
 

@@ -1,7 +1,7 @@
 import sqlite3
 from datetime import datetime
 from zoneinfo import ZoneInfo
-from ...shared.storage.sqlite import SQLiteStorage
+from src.shared.storage.sqlite import SQLiteStorage
 from ..domain.reminder import Reminder
 
 class ReminderRepository:
