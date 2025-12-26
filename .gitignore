@@ -134,3 +134,4 @@ var/logs/
 .Trashes
 ehthumbs.db
 Thumbs.db
+*.zip
