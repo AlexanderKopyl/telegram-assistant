@@ -79,6 +79,7 @@ Security notes:
 - Do not commit real tokens or user IDs.
 - If `ALLOWED_USER_IDS` is empty, startup fails and all users are blocked.
 - Allowlist is enforced by middleware and replies with `Access denied.` to unauthorized users.
+- To find your Telegram user ID, message `@userinfobot` in Telegram and copy the numeric `id` it replies with.
 
 ## Local Setup & Run
 
@@ -182,8 +183,3 @@ Pitfalls to avoid:
 - APScheduler shutdown is non‑awaitable; call `scheduler.shutdown()`.
 
 ## Troubleshooting
-
-- `ModuleNotFoundError: apscheduler` → `pip install -r requirements.txt` inside `bot/`.
-- `attempted relative import with no known parent package` → run `python -m src.main` from `bot/`.
-- Wrong venv selected → `python -c "import sys; print(sys.executable)"`.
-- `AttributeError: 'ReminderService' object has no attribute 'set_send_callback'` → ensure `bot/src/modules/reminders/application/service.py` defines `set_send_callback` and `_send_reminder` is async.
